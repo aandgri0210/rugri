@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>RuGri Race - Contacto</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="main-header">
+      <div class="header-inner">
+      <div class="logo">
+        <span class="logo-main">RuGri</span>
+        <span class="logo-sub">Race</span>
+      </div>
+
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="catalogo.html" class="nav-link">Catálogo</a>
+        <a href="contacto.html" class="nav-link active">Contacto</a>
+      </nav>
+
+      <div class="header-search">
+        <input type="text" placeholder="Buscar moto..." aria-label="Buscar moto">
+        <button aria-label="Buscar">
+          🔍
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- CONTACTO -->
+    <section id="contacto" class="section section-contacto">
+      <div class="section-header">
+        <h2>Contacto</h2>
+      </div>
+
+    <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="nombreCompleto">Nombre completo</label>
+          <input type="text" id="nombreCompleto" name="nombreCompleto" required>
+          <span class="form-error" data-error-for="nombreCompleto"></span>
+        </div>
+
+        <div class="form-row form-row-inline">
+          <div class="form-group">
+            <label for="telefono">Número de teléfono</label>
+            <input type="tel" id="telefono" name="telefono" required>
+            <span class="form-error" data-error-for="telefono"></span>
+          </div>
+          <div class="form-group">
+            <label for="direccion">Dirección</label>
+            <input type="text" id="direccion" name="direccion">
+            <span class="form-error" data-error-for="direccion"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" required>
+          <span class="form-error" data-error-for="email"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+          <span class="form-error" data-error-for="mensaje"></span>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">
+            <span class="btn-text">Enviar</span>
+            <span class="btn-loader" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <p class="form-success" id="formSuccess" hidden>
+          Mensaje enviado correctamente. Nos pondremos en contacto contigo lo antes posible.
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-inner">
+      <p>© 2025 RuGri Race. Todos los derechos reservados.</p>
+      <p>
+        Tel: 900 123 456 · Email: info@rugri-race.com ·
+        Dirección: Calle Motor 123, Speedtown
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

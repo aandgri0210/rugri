@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>RuGri Race - Catálogo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="main-header">
+      <div class="header-inner">
+      <div class="logo">
+        <span class="logo-main">RuGri</span>
+        <span class="logo-sub">Race</span>
+      </div>
+
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="catalogo.html" class="nav-link active">Catálogo</a>
+        <a href="contacto.html" class="nav-link">Contacto</a>
+      </nav>
+
+      <div class="header-search">
+        <input type="text" placeholder="Buscar moto..." aria-label="Buscar moto">
+        <button aria-label="Buscar">
+          🔍
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- CATÁLOGO -->
+    <section id="catalogo" class="section section-catalogo">
+      <div class="section-header">
+        <h2>Catálogo</h2>
+      </div>
+
+      <div class="catalogo-filtros">
+        <div class="search-inline">
+          <input type="text" id="searchCatalogo" placeholder="Buscar en catálogo...">
+          <button id="btnBuscarCatalogo">🔍</button>
+        </div>
+
+        <div class="filters-row">
+          <select aria-label="Marca">
+            <option>Marca</option>
+            <option>Yamaha</option>
+            <option>Kawasaki</option>
+            <option>Honda</option>
+          </select>
+          <select aria-label="Modelo">
+            <option>Modelo</option>
+          </select>
+          <select aria-label="Cilindrada">
+            <option>Cilindrada</option>
+            <option>125cc</option>
+            <option>300cc</option>
+            <option>600cc</option>
+          </select>
+          <select aria-label="Permiso">
+            <option>Permiso</option>
+            <option>A1</option>
+            <option>A2</option>
+            <option>A</option>
+          </select>
+          <button class="btn-link" id="clearFilters">Borrar filtro</button>
+        </div>
+      </div>
+
+      <div class="cards-grid catalog-grid">
+        <!-- Reutiliza el mismo estilo de tarjeta -->
+        <article class="card card-product" data-open-detail="1">
+          <div class="card-image-placeholder">
+            <span>Moto 1</span>
+          </div>
+          <h3>Sport 600</h3>
+          <p class="card-desc">Deportiva media cilindrada, ideal para el día a día.</p>
+          <p class="card-price">9.900 €</p>
+          <a href="detalle1.html" class="btn btn-small btn-primary">Ver moto</a>
+        </article>
+
+        <article class="card card-product" data-open-detail="2">
+          <div class="card-image-placeholder">
+            <span>Moto 2</span>
+          </div>
+          <h3>Naked 750</h3>
+          <p class="card-desc">Confort, prestaciones y diseño agresivo.</p>
+          <p class="card-price">11.500 €</p>
+          <a href="detalle2.html" class="btn btn-small btn-primary">Ver moto</a>
+        </article>
+
+        <article class="card card-product" data-open-detail="3">
+          <div class="card-image-placeholder">
+            <span>Moto 3</span>
+          </div>
+          <h3>Scooter Urbano</h3>
+          <p class="card-desc">Movilidad urbana cómoda y eficiente.</p>
+          <p class="card-price">4.200 €</p>
+          <a href="detalle3.html" class="btn btn-small btn-primary">Ver moto</a>
+        </article>
+
+        <article class="card card-product" data-open-detail="4">
+          <div class="card-image-placeholder">
+            <span>Moto 4</span>
+          </div>
+          <h3>Adventure 900</h3>
+          <p class="card-desc">Perfecta para rutas largas y viajes.</p>
+          <p class="card-price">13.900 €</p>
+          <a href="detalle4.html" class="btn btn-small btn-primary">Ver moto</a>
+        </article>
+
+        <article class="card card-product" data-open-detail="5">
+          <div class="card-image-placeholder">
+            <span>Moto 5</span>
+          </div>
+          <h3>Custom 1200</h3>
+          <p class="card-desc">Estilo clásico con carácter.</p>
+          <p class="card-price">15.500 €</p>
+          <a href="detalle5.html" class="btn btn-small btn-primary">Ver moto</a>
+        </article>
+
+        <article class="card card-product" data-open-detail="6">
+          <div class="card-image-placeholder">
+            <span>Moto 6</span>
+          </div>
+          <h3>Trail 650</h3>
+          <p class="card-desc">Versátil en carretera y pistas.</p>
+          <p class="card-price">10.300 €</p>
+          <a href="detalle6.html" class="btn btn-small btn-primary">Ver moto</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-inner">
+      <p>© 2025 RuGri Race. Todos los derechos reservados.</p>
+      <p>
+        Tel: 900 123 456 · Email: info@rugri-race.com ·
+        Dirección: Calle Motor 123, Speedtown
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
