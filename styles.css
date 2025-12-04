@@ -10,6 +10,30 @@
   --border-soft: #333333;
 }
 
+/* Custom web fonts (place font files in `rugri/fonts/`)
+   NOTE: I cannot include or distribute font files. Download MotorStrike and Coolvetica
+   from their sources and place them in the `fonts/` folder using the filenames below.
+*/
+@font-face{
+  font-family: "MotorStrike";
+  src: url("fonts/MotorStrike.woff2") format("woff2"),
+       url("fonts/MotorStrike.woff") format("woff"),
+       url("fonts/MotorStrike.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face{
+  font-family: "Coolvetica";
+  src: url("fonts/Coolvetica.woff2") format("woff2"),
+       url("fonts/Coolvetica.woff") format("woff"),
+       url("fonts/Coolvetica.otf") format("opentype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* Reset simple */
 *,
 *::before,
@@ -26,7 +50,7 @@ body {
 }
 
 body {
-  font-family: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Coolvetica', 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--bg-main);
   color: var(--text-main);
 }
@@ -77,8 +101,12 @@ main {
   line-height: 1;
   text-transform: uppercase;
 }
+h1, h2 {
+   font-family: MotorStrike;
+}
 
 .logo-main {
+  font-family: 'MotorStrike', 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   font-weight: 800;
   font-size: 1.2rem;
   letter-spacing: 0.16em;
